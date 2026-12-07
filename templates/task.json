@@ -1,0 +1,26 @@
+{
+  "id": "task-YYYYMMDD-NNN",
+  "from": "orca-chat",
+  "created_at": "YYYY-MM-DDTHH:MM:SS+08:00",
+  "goal": "一句话目标",
+  "repo": "github.com/<owner>/<repo>",
+  "main_repo": "/absolute/path/to/main/repo",
+  "worktree": "/absolute/path/to/worktree",
+  "branch": "task/<short-name>",
+  "base": "main",
+  "acceptance": [
+    "可验证的验收标准 1",
+    "可验证的验收标准 2"
+  ],
+  "constraints": [
+    "不执行 git commit",
+    "只改 <file>"
+  ],
+  "fallback_chain": ["codebuddy", "opencode", "trae"],
+  "budget": { "limit_tokens": 2000000, "spent_tokens": 0, "warn_at": 0.8, "hard_stop": true },
+  "claim": null,
+  "handoff": [],
+  "handback": null,
+  "review": null,
+  "status": "created"
+}

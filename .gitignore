@@ -1,0 +1,13 @@
+# 运行时账本和工作区：含本机绝对路径、代码 diff、agent 原始输出
+# 不随仓库分发；克隆后由 agent-new.sh / agent-doctor.sh 自动创建。
+tasks/*
+!tasks/.gitkeep
+worktrees/
+orca-run.json
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
