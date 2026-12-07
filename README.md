@@ -4,6 +4,8 @@ Orca 负责调度和审计，OpenCode / CodeBuddy / Trae 是平级 worker。代�
 
 整个项目可以放在任意目录：`AGENT_ARTIFACTS` 默认就是项目根目录，脚本用自身位置解析依赖，不依赖固定路径。
 
+> 如果配置环境的是另一个 AI agent，让它直接读 `AGENTS.md`；那份是按 agent 执行习惯写的，包含预检、安装、自检和回报格式。
+
 ## 目录结构
 
 ```
